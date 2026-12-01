@@ -1,11 +1,15 @@
 class Solution:
     def majorityElement(self, nums: list[int]) -> int:
-        n = len(nums)
-        freq = n // 2
-        res = {}
+        candidate = None
+        count = 0
 
-        for i in range(n): 
-            res[nums[i]] = res.get(nums[i], 0) + 1
+        for num in nums: 
+            if count == 0: 
+                candidate = num
 
-            if res[nums[i]] > freq: 
-                return nums[i]
+            if candidate == num: 
+                count += 1
+            else: 
+                count -= 1
+            
+        return candidate
