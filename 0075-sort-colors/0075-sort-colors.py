@@ -1,11 +1,24 @@
 class Solution:
     def sortColors(self, nums: list[int]) -> None:
-        n = len(nums)
-        for i in range(n): 
-            key = nums[i]
-            j = i - 1
-            while j >= 0 and nums[j] > key: 
-                nums[j+1] = nums[j]
-                j -= 1
-            nums[j+1] = key
+        count0 = count1 = count2 = 0
+        for num in nums: 
+            if num == 0: 
+                count0 += 1
+            elif num == 1: 
+                count1 += 1
+            else: 
+                count2 += 1
+
+        idx = 0
+        for _ in range(count0):
+            nums[idx] = 0 
+            idx += 1
+        for _ in range(count1): 
+            nums[idx] = 1
+            idx += 1
+        for _ in range(count2):
+            nums[idx] = 2
+            idx += 1 
+            
+
         
