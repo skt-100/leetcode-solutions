@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/skt-100/leetcode-solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/skt-100/leetcode-solutions/tree/master/0229-majority-element-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -156,16 +157,4 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/skt-100/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
-## BoyerÃÂ¢ÃÂÃÂMoore Majority Vote Algorithm
-|  |
-| ------- |
-| [0229-majority-element-ii](https://github.com/skt-100/leetcode-solutions/tree/master/0229-majority-element-ii) |
-## BoyerÃ¢ÂÂMoore Majority Vote Algorithm
-|  |
-| ------- |
-| [0229-majority-element-ii](https://github.com/skt-100/leetcode-solutions/tree/master/0229-majority-element-ii) |
-## BoyerâMoore Majority Vote Algorithm
-|  |
-| ------- |
-| [0229-majority-element-ii](https://github.com/skt-100/leetcode-solutions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
