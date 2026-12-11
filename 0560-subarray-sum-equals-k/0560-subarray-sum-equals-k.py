@@ -8,7 +8,6 @@ class Solution:
 
         for i in range(n):
             cum += nums[i]
-            prefix_nums.append(cum)
             count += freq.get(cum - k, 0)
             freq[cum] = freq.get(cum, 0) + 1
 
