@@ -2,11 +2,11 @@
 
 <table width="100%">
   <tr>
-    <td width="32%" align="center" valign="middle">
+    <td width="50%" align="center" valign="middle">
       <img src="coding.jpeg" alt="Arch Linux & Problem Solving" width="100%" />
       <p>Daily problem solving, clean algorithms, and first-principles thinking.</p>
     </td>
-    <td width="68%" valign="middle">
+    <td width="50%" valign="middle">
 
 ```python
 def definition(problem): ...
