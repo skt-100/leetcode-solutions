@@ -4,7 +4,6 @@
   <tr>
     <td width="50%" valign="middle">
       <img src="coding.jpeg" alt="Arch Linux & Problem Solving" width="100%" />
-    
     </td>
     <td width="50%" valign="middle">
 
