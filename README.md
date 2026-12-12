@@ -1,30 +1,33 @@
 # leetcode-solutions
-<table>
+
+<table width="100%">
   <tr>
-    <td width="45%" align="center" valign="middle">
+    <td width="32%" align="center" valign="middle">
       <img src="coding.jpeg" alt="Arch Linux & Problem Solving" width="100%" />
     </td>
-    <td width="55%" valign="top">
+    <td width="68%" valign="middle">
 
 ```python
-class ProblemSolver:
+def definition(problem): ...
+def analyze(problem): ...
+def design(problem): ...
+def implementation(problem): ...
+def test(solution): ...
+def optimize(solution): ...
 
-    def __init__(self):
-        self.os = "Arch Linux"
-        self.tools = ["Pen", "Notebook", "First Principles"]
-        self.mindset = "No hints. Just pure logic."
-
-    def solve(self, problem):
-        while not problem.understood:
-            self.think_on_paper(problem)
-            self.trace_edge_cases()
-
-        while problem.complexity > "Optimal":
-            self.optimize_from_scratch()
-
-        return "Accepted"
+def solve(problem):
+    definition(problem)
+    analyze(problem)
+    design(problem)
+    solution = implementation(problem)
+    test(solution)
+    return optimize(solution)
 ```
+
+  </td>
+  </tr>
 </table>
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
