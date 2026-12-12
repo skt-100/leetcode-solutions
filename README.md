@@ -1,6 +1,30 @@
 # leetcode-solutions
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub 2.0](https://github.com/maitreya2954/LeetHub-2.0-Firefox)
+<table>
+  <tr>
+    <td width="45%" align="center" valign="middle">
+      <img src="coding.jpeg" alt="Arch Linux & Problem Solving" width="100%" />
+    </td>
+    <td width="55%" valign="top">
 
+```python
+class ProblemSolver:
+
+    def __init__(self):
+        self.os = "Arch Linux"
+        self.tools = ["Pen", "Notebook", "First Principles"]
+        self.mindset = "No hints. Just pure logic."
+
+    def solve(self, problem):
+        while not problem.understood:
+            self.think_on_paper(problem)
+            self.trace_edge_cases()
+
+        while problem.complexity > "Optimal":
+            self.optimize_from_scratch()
+
+        return "Accepted"
+```
+</table>
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
