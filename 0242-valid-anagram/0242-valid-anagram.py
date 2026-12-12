@@ -2,22 +2,21 @@ class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         n1 = len(s)
         n2 = len(t)
-        count_s = {}
-        count_t = {}
+        freq_1 = {}
+        freq_2 = {}
 
-        if n1 != n2: 
-            return False
-
-        for i in range(n1):
-            if s[i] in count_s: 
-                count_s[s[i]] = count_s[s[i]] + 1
+        for i in range(n1): 
+            if s[i] in freq_1: 
+                freq_1[s[i]] = freq_1[s[i]] + 1
             else: 
-                count_s[s[i]] = 1
+                freq_1[s[i]] = 1
 
-            if t[i] in count_t: 
-                count_t[t[i]] = count_t[t[i]] + 1
+        
+        for i in range(n2): 
+            if t[i] in freq_2: 
+                freq_2[t[i]] = freq_2[t[i]] + 1
             else: 
-                count_t[t[i]] = 1
-
-        return count_s == count_t
+                freq_2[t[i]] = 1
+        
+        return freq_1 == freq_2
         
