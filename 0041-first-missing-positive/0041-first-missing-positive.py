@@ -1,14 +1,19 @@
 class Solution:
     def firstMissingPositive(self, nums: list[int]) -> int:
-        nums = set(nums)
         n     = len(nums)
-        count = 1
 
-        for i in range(n+1):
-            if count not in nums: 
-                return count
+        # Cyclic Sort
+        i = 0
+        while i < n: # Swap
+            correctIdx = nums[i] - 1
+
+            if 1 <= nums[i] <= n and nums[i] != nums[correctIdx]: 
+                nums[i], nums[correctIdx] = nums[correctIdx], nums[i]
             else: 
-                count += 1
-            
-            
-        
+                i += 1
+
+        for i in range(n): # Check
+            if nums[i] != i+1:
+                return i+1
+
+        return n+1
