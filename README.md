@@ -4,6 +4,7 @@
   <tr>
     <td width="32%" align="center" valign="middle">
       <img src="coding.jpeg" alt="Arch Linux & Problem Solving" width="100%" />
+      <p>Daily problem solving, clean algorithms, and first-principles thinkingز</p>
     </td>
     <td width="68%" valign="middle">
 
