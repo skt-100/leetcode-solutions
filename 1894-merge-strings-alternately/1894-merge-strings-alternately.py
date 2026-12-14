@@ -8,12 +8,8 @@ class Solution:
         j = 0
 
         while i < n1 and j < n2: 
-            if ord(word1[i]) < ord(word2[j]): 
-                result += word1[i]
-                result += word2[j]
-            else: 
-                result += word1[j]
-                result += word2[i]
+            result += word1[i]
+            result += word2[j]
             i += 1
             j += 1
 
