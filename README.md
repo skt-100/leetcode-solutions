@@ -37,6 +37,7 @@ def solve(problem):
 | [0041-first-missing-positive](https://github.com/skt-100/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/skt-100/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/skt-100/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/skt-100/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/skt-100/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/skt-100/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/skt-100/leetcode-solutions/tree/master/0169-majority-element) |
@@ -75,6 +76,7 @@ def solve(problem):
 | ------- |
 | [0049-group-anagrams](https://github.com/skt-100/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/skt-100/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/skt-100/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/skt-100/leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/skt-100/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/skt-100/leetcode-solutions/tree/master/0229-majority-element-ii) |
@@ -100,6 +102,7 @@ def solve(problem):
 | ------- |
 | [0027-remove-element](https://github.com/skt-100/leetcode-solutions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/skt-100/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/skt-100/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/skt-100/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/skt-100/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/skt-100/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
