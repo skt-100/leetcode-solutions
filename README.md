@@ -32,6 +32,7 @@ def solve(problem):
 | ------- |
 | [0001-two-sum](https://github.com/skt-100/leetcode-solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/skt-100/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/skt-100/leetcode-solutions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/skt-100/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/skt-100/leetcode-solutions/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/skt-100/leetcode-solutions/tree/master/0036-valid-sudoku) |
@@ -76,6 +77,7 @@ def solve(problem):
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/skt-100/leetcode-solutions/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/skt-100/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/skt-100/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/skt-100/leetcode-solutions/tree/master/0088-merge-sorted-array) |
@@ -102,6 +104,7 @@ def solve(problem):
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/skt-100/leetcode-solutions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/skt-100/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/skt-100/leetcode-solutions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/skt-100/leetcode-solutions/tree/master/0075-sort-colors) |
