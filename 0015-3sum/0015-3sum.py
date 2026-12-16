@@ -9,10 +9,9 @@ class Solution:
                 continue
             j = i + 1
             k = n - 1
-
             while j < k: 
                 total = nums[i] + nums[j] + nums[k]
-                if total < 0: 
+                if total < 0:
                     j += 1
                 elif total > 0: 
                     k -= 1
@@ -22,5 +21,7 @@ class Solution:
                     k -= 1
                     while j < k and nums[j] == nums[j-1]: 
                         j += 1
+            
         return res
+
             
