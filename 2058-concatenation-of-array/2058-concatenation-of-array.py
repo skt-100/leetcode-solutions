@@ -3,8 +3,8 @@ class Solution:
         n = len(nums)
         ans = [None] * (2*n)
 
-        for i in range(n): 
+        for i in range(n):
             ans[i] = nums[i]
-            ans[i+n] = nums[i]
-
+            ans[n+i] = nums[i]
+            
         return ans
