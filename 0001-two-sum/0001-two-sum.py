@@ -3,10 +3,10 @@ class Solution:
         n = len(nums)
         prev_map = {}
 
-        for i in range(n): 
-            x = target - nums[i]
-            if x in prev_map: 
-                return [prev_map[x], i]
+        for i in range(n):
+            diff = target - nums[i]
+            if diff in prev_map: 
+                return [prev_map[diff], i]
             else: 
-                prev_map[nums[i]] = i 
+                prev_map[nums[i]] = i
         
