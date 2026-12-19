@@ -39,6 +39,7 @@ def solve(problem):
 | [0027-remove-element](https://github.com/skt-100/leetcode-solutions/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/skt-100/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/skt-100/leetcode-solutions/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/skt-100/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/skt-100/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/skt-100/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/skt-100/leetcode-solutions/tree/master/0088-merge-sorted-array) |
@@ -115,6 +116,7 @@ def solve(problem):
 | [0018-4sum](https://github.com/skt-100/leetcode-solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/skt-100/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/skt-100/leetcode-solutions/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/skt-100/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/skt-100/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/skt-100/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/skt-100/leetcode-solutions/tree/master/0125-valid-palindrome) |
@@ -209,6 +211,7 @@ def solve(problem):
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/skt-100/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/skt-100/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 ## Greedy
 |  |
@@ -229,4 +232,12 @@ def solve(problem):
 |  |
 | ------- |
 | [0917-boats-to-save-people](https://github.com/skt-100/leetcode-solutions/tree/master/0917-boats-to-save-people) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/skt-100/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/skt-100/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
