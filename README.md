@@ -66,6 +66,7 @@ def solve(problem):
 |  |
 | ------- |
 | [2058-concatenation-of-array](https://github.com/skt-100/leetcode-solutions/tree/master/2058-concatenation-of-array) |
+| [4275-traffic-signal-color](https://github.com/skt-100/leetcode-solutions/tree/master/4275-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -114,6 +115,7 @@ def solve(problem):
 | [0567-permutation-in-string](https://github.com/skt-100/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/skt-100/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [1894-merge-strings-alternately](https://github.com/skt-100/leetcode-solutions/tree/master/1894-merge-strings-alternately) |
+| [4275-traffic-signal-color](https://github.com/skt-100/leetcode-solutions/tree/master/4275-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -242,6 +244,7 @@ def solve(problem):
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/skt-100/leetcode-solutions/tree/master/0189-rotate-array) |
+| [4275-traffic-signal-color](https://github.com/skt-100/leetcode-solutions/tree/master/4275-traffic-signal-color) |
 ## Timsort
 |  |
 | ------- |
